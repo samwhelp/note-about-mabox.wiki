@@ -1,1 +1,1 @@
-[note-about-mabox](https://github.com/samwhelp/note-about-mabox) | [wiki](https://github.com/samwhelp/note-about-mabox/wiki)
+[note-about-mabox](https://samwhelp.github.io/note-about-mabox/) | [github](https://github.com/samwhelp/note-about-mabox) | [wiki](https://github.com/samwhelp/note-about-mabox/wiki)
