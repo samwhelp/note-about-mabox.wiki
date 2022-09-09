@@ -1,3 +1,3 @@
 * [Home](Home)
 * [Keybind](keybind)
-    [System](keybind-system-control)
+    * [System](keybind-system-control)
