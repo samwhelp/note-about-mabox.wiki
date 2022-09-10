@@ -3,7 +3,7 @@
 
 ## restart openbox
 
-* [config snippet](https://github.com/samwhelp/note-about-mabox/blob/gh-pages/_demo/project/mabox-adjustment/asset/overlay/etc/skel/.config/openbox/share/gen/openbox-gen-rc/Section/Keybind/SystemExit.php#L54-L61)
+* [config snippet](https://github.com/samwhelp/note-about-mabox/blob/gh-pages/_demo/project/mabox-adjustment/asset/overlay/etc/skel/.config/openbox/share/gen/openbox-gen-rc/Section/Keybind/SystemExit.php#L55-L62)
 
 | Keybind           | Action        | Command             |
 | ----------------- | ------------ | -------------------- |
@@ -23,7 +23,7 @@
 
 ## screen lock
 
-* [config snippet](https://github.com/samwhelp/note-about-mabox/blob/gh-pages/_demo/project/mabox-adjustment/asset/overlay/etc/skel/.config/openbox/share/gen/openbox-gen-rc/Section/Keybind/SystemExit.php#L4-14)
+* [config snippet](https://github.com/samwhelp/note-about-mabox/blob/gh-pages/_demo/project/mabox-adjustment/asset/overlay/etc/skel/.config/openbox/share/gen/openbox-gen-rc/Section/Keybind/SystemExit.php#L4-L14)
 
 | Keybind           | Action        | Command             |
 | ----------------- | ------------ | -------------------- |
